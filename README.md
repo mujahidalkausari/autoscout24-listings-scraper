@@ -236,7 +236,7 @@ the [Actor page](https://apify.com/alkausari_mujahid/autoscout24-scraper).
 
 Questions, bugs or feature requests: open an issue in the
 [Actor's Issues tab](https://apify.com/alkausari_mujahid/autoscout24-scraper/issues), or
-email [alkausarimujahid@gmail.com](mailto:alkausarimujahid@gmail.com).
+get in touch through [AyzalSoft](https://ayzalsoft.com).
 
 *This is an independent tool. It is not affiliated with, endorsed by or sponsored by
 AutoScout24. "AutoScout24" is a trademark of its owner and is used here only to describe the
